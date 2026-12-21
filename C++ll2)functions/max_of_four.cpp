@@ -20,4 +20,5 @@ int main(){
     std::cin>> p >> q >> r >> s;
     std::cout<<"The max of four is "<<max_of_four( p, q, r, s)<<std::endl;
     return 0;
+
 }
